@@ -7,6 +7,7 @@
 
 ## Tech Stack 🎒
 
+- Spring, AWS (java & kotlin)
 - React(NextJS & Gatsby), Redux
 - NodeJS, Express, TypeScript
 - React-Native, Flutter, Android
