@@ -8,10 +8,10 @@
 ## Tech Stack 🎒
 
 - Spring, AWS (java & kotlin)
-- React(NextJS & Gatsby), Redux
+- React, NextJS, Redux
 - NodeJS, Express, TypeScript
-- React-Native, Flutter, Android
-- MongoDB, MySQL, Redis
+- React-Native, Android
+- MongoDB, PostgreSQL, Redis
 
 
 ## Contact 🤝
@@ -27,7 +27,7 @@
   "firstName": "Dipesh",
   "lastName": "Joshi",
   "role": "Full-Stack Developer",
-  "age": 22,
+  "age": 25,
   "location": "New Delhi, India",
   "available": true,
 }
